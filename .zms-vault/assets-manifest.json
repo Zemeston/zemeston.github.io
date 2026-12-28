@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-28T14:52:46.045Z",
+  "assets": {
+    "uploads/work-zelix-logo.png": {
+      "id": "uploads/work-zelix-logo.png",
+      "fileName": "work-zelix-logo.png",
+      "originalName": "work-zelix-logo.png",
+      "folder": "uploads",
+      "repoPath": "uploads/work-zelix-logo.png",
+      "publicUrl": "./uploads/work-zelix-logo.png",
+      "byteSize": 1380857,
+      "remoteSynced": true,
+      "addedAt": "2026-12-28T14:00:00.000Z"
+    },
+    "uploads/avatar-zelix.png": {
+      "id": "uploads/avatar-zelix.png",
+      "fileName": "avatar-zelix.png",
+      "originalName": "avatar-zelix.png",
+      "folder": "uploads",
+      "repoPath": "uploads/avatar-zelix.png",
+      "publicUrl": "./uploads/avatar-zelix.png",
+      "byteSize": 337100,
+      "remoteSynced": true,
+      "addedAt": "2026-12-28T14:00:00.000Z"
+    },
+    "uploads/work-zelix-psd-thumb.png": {
+      "id": "uploads/work-zelix-psd-thumb.png",
+      "fileName": "work-zelix-psd-thumb.png",
+      "originalName": "work-zelix-psd-thumb.png",
+      "folder": "uploads",
+      "repoPath": "uploads/work-zelix-psd-thumb.png",
+      "publicUrl": "./uploads/work-zelix-psd-thumb.png",
+      "byteSize": 1783692,
+      "remoteSynced": true,
+      "addedAt": "2026-12-28T14:00:00.000Z"
+    },
+    "psds/cryo-hex-identity.psd": {
+      "id": "psds/cryo-hex-identity.psd",
+      "fileName": "cryo-hex-identity.psd",
+      "originalName": "cryo-hex-identity.psd",
+      "folder": "psds",
+      "repoPath": "psds/cryo-hex-identity.psd",
+      "publicUrl": "./psds/cryo-hex-identity.psd",
+      "byteSize": 2040597,
+      "remoteSynced": true,
+      "addedAt": "2026-12-28T14:52:45.268Z"
+    },
+    "uploads/cryo-hex-identity-thumb.png": {
+      "id": "uploads/cryo-hex-identity-thumb.png",
+      "fileName": "cryo-hex-identity-thumb.png",
+      "originalName": "cryo-hex-identity-thumb.png",
+      "folder": "uploads",
+      "repoPath": "uploads/cryo-hex-identity-thumb.png",
+      "publicUrl": "./uploads/cryo-hex-identity-thumb.png",
+      "byteSize": 179198,
+      "remoteSynced": true,
+      "addedAt": "2026-12-28T14:52:45.268Z"
+    },
+    "psds/vortex-esports-emblem.psd": {
+      "id": "psds/vortex-esports-emblem.psd",
+      "fileName": "vortex-esports-emblem.psd",
+      "originalName": "vortex-esports-emblem.psd",
+      "folder": "psds",
+      "repoPath": "psds/vortex-esports-emblem.psd",
+      "publicUrl": "./psds/vortex-esports-emblem.psd",
+      "byteSize": 2394692,
+      "remoteSynced": true,
+      "addedAt": "2026-12-28T14:52:45.421Z"
+    },
+    "uploads/vortex-esports-emblem-thumb.png": {
+      "id": "uploads/vortex-esports-emblem-thumb.png",
+      "fileName": "vortex-esports-emblem-thumb.png",
+      "originalName": "vortex-esports-emblem-thumb.png",
+      "folder": "uploads",
+      "repoPath": "uploads/vortex-esports-emblem-thumb.png",
+      "publicUrl": "./uploads/vortex-esports-emblem-thumb.png",
+      "byteSize": 190636,
+      "remoteSynced": true,
+      "addedAt": "2026-12-28T14:52:45.421Z"
+    },
+    "psds/nova-channel-banner.psd": {
+      "id": "psds/nova-channel-banner.psd",
+      "fileName": "nova-channel-banner.psd",
+      "originalName": "nova-channel-banner.psd",
+      "folder": "psds",
+      "repoPath": "psds/nova-channel-banner.psd",
+      "publicUrl": "./psds/nova-channel-banner.psd",
+      "byteSize": 2789952,
+      "remoteSynced": true,
+      "addedAt": "2026-12-28T14:52:45.535Z"
+    },
+    "uploads/nova-channel-banner-thumb.png": {
+      "id": "uploads/nova-channel-banner-thumb.png",
+      "fileName": "nova-channel-banner-thumb.png",
+      "originalName": "nova-channel-banner-thumb.png",
+      "folder": "uploads",
+      "repoPath": "uploads/nova-channel-banner-thumb.png",
+      "publicUrl": "./uploads/nova-channel-banner-thumb.png",
+      "byteSize": 190227,
+      "remoteSynced": true,
+      "addedAt": "2026-12-28T14:52:45.535Z"
+    },
+    "psds/frostbite-discord-banner.psd": {
+      "id": "psds/frostbite-discord-banner.psd",
+      "fileName": "frostbite-discord-banner.psd",
+      "originalName": "frostbite-discord-banner.psd",
+      "folder": "psds",
+      "repoPath": "psds/frostbite-discord-banner.psd",
+      "publicUrl": "./psds/frostbite-discord-banner.psd",
+      "byteSize": 1648678,
+      "remoteSynced": true,
+      "addedAt": "2026-12-28T14:52:45.611Z"
+    },
+    "uploads/frostbite-discord-banner-thumb.png": {
+      "id": "uploads/frostbite-discord-banner-thumb.png",
+      "fileName": "frostbite-discord-banner-thumb.png",
+      "originalName": "frostbite-discord-banner-thumb.png",
+      "folder": "uploads",
+      "repoPath": "uploads/frostbite-discord-banner-thumb.png",
+      "publicUrl": "./uploads/frostbite-discord-banner-thumb.png",
+      "byteSize": 145372,
+      "remoteSynced": true,
+      "addedAt": "2026-12-28T14:52:45.611Z"
+    },
+    "psds/subzero-ad-poster.psd": {
+      "id": "psds/subzero-ad-poster.psd",
+      "fileName": "subzero-ad-poster.psd",
+      "originalName": "subzero-ad-poster.psd",
+      "folder": "psds",
+      "repoPath": "psds/subzero-ad-poster.psd",
+      "publicUrl": "./psds/subzero-ad-poster.psd",
+      "byteSize": 2854786,
+      "remoteSynced": true,
+      "addedAt": "2026-12-28T14:52:45.731Z"
+    },
+    "uploads/subzero-ad-poster-thumb.png": {
+      "id": "uploads/subzero-ad-poster-thumb.png",
+      "fileName": "subzero-ad-poster-thumb.png",
+      "originalName": "subzero-ad-poster-thumb.png",
+      "folder": "uploads",
+      "repoPath": "uploads/subzero-ad-poster-thumb.png",
+      "publicUrl": "./uploads/subzero-ad-poster-thumb.png",
+      "byteSize": 277372,
+      "remoteSynced": true,
+      "addedAt": "2026-12-28T14:52:45.731Z"
+    },
+    "psds/hyperion-festival-poster.psd": {
+      "id": "psds/hyperion-festival-poster.psd",
+      "fileName": "hyperion-festival-poster.psd",
+      "originalName": "hyperion-festival-poster.psd",
+      "folder": "psds",
+      "repoPath": "psds/hyperion-festival-poster.psd",
+      "publicUrl": "./psds/hyperion-festival-poster.psd",
+      "byteSize": 2368917,
+      "remoteSynced": true,
+      "addedAt": "2026-12-28T14:52:45.831Z"
+    },
+    "uploads/hyperion-festival-poster-thumb.png": {
+      "id": "uploads/hyperion-festival-poster-thumb.png",
+      "fileName": "hyperion-festival-poster-thumb.png",
+      "originalName": "hyperion-festival-poster-thumb.png",
+      "folder": "uploads",
+      "repoPath": "uploads/hyperion-festival-poster-thumb.png",
+      "publicUrl": "./uploads/hyperion-festival-poster-thumb.png",
+      "byteSize": 195211,
+      "remoteSynced": true,
+      "addedAt": "2026-12-28T14:52:45.831Z"
+    },
+    "psds/aether-dashboard-ui.psd": {
+      "id": "psds/aether-dashboard-ui.psd",
+      "fileName": "aether-dashboard-ui.psd",
+      "originalName": "aether-dashboard-ui.psd",
+      "folder": "psds",
+      "repoPath": "psds/aether-dashboard-ui.psd",
+      "publicUrl": "./psds/aether-dashboard-ui.psd",
+      "byteSize": 2135163,
+      "remoteSynced": true,
+      "addedAt": "2026-12-28T14:52:45.949Z"
+    },
+    "uploads/aether-dashboard-ui-thumb.png": {
+      "id": "uploads/aether-dashboard-ui-thumb.png",
+      "fileName": "aether-dashboard-ui-thumb.png",
+      "originalName": "aether-dashboard-ui-thumb.png",
+      "folder": "uploads",
+      "repoPath": "uploads/aether-dashboard-ui-thumb.png",
+      "publicUrl": "./uploads/aether-dashboard-ui-thumb.png",
+      "byteSize": 102388,
+      "remoteSynced": true,
+      "addedAt": "2026-12-28T14:52:45.949Z"
+    },
+    "psds/pulse-mobile-ui.psd": {
+      "id": "psds/pulse-mobile-ui.psd",
+      "fileName": "pulse-mobile-ui.psd",
+      "originalName": "pulse-mobile-ui.psd",
+      "folder": "psds",
+      "repoPath": "psds/pulse-mobile-ui.psd",
+      "publicUrl": "./psds/pulse-mobile-ui.psd",
+      "byteSize": 2575311,
+      "remoteSynced": true,
+      "addedAt": "2026-12-28T14:52:46.044Z"
+    },
+    "uploads/pulse-mobile-ui-thumb.png": {
+      "id": "uploads/pulse-mobile-ui-thumb.png",
+      "fileName": "pulse-mobile-ui-thumb.png",
+      "originalName": "pulse-mobile-ui-thumb.png",
+      "folder": "uploads",
+      "repoPath": "uploads/pulse-mobile-ui-thumb.png",
+      "publicUrl": "./uploads/pulse-mobile-ui-thumb.png",
+      "byteSize": 142542,
+      "remoteSynced": true,
+      "addedAt": "2026-12-28T14:52:46.044Z"
+    }
+  }
+}

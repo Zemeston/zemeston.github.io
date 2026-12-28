@@ -1,0 +1,58 @@
+[
+  {
+    "id": "srv-logo",
+    "title": {
+      "fa": "طراحی لوگو و هویت بصری",
+      "en": "Logo & Brand Identity"
+    },
+    "desc": {
+      "fa": "تایپوگرافی اختصاصی، لوگوتایپ، مونوگرام و پکیج کامل هویت برند با فرم‌های متمایز.",
+      "en": "Custom wordmarks, monograms, logotypes, and cohesive brand identity systems built to stand out."
+    },
+    "badge": "Brand & Logo",
+    "icon": "pen",
+    "filterCategory": "logo"
+  },
+  {
+    "id": "srv-banner",
+    "title": {
+      "fa": "بنر و کاور حرفه‌ای",
+      "en": "Banners & Channel Art"
+    },
+    "desc": {
+      "fa": "بنرهای تبلیغاتی، کاور یوتیوب، توییچ، دیسکورد و هدرهای چشم‌گیر با نورپردازی سینمایی.",
+      "en": "High-impact promotional banners, YouTube, Twitch, and Discord headers with atmospheric lighting."
+    },
+    "badge": "Banners",
+    "icon": "image",
+    "filterCategory": "banner"
+  },
+  {
+    "id": "srv-poster",
+    "title": {
+      "fa": "پوستر تبلیغاتی",
+      "en": "Advertising Posters"
+    },
+    "desc": {
+      "fa": "طراحی پوسترهای رویداد، کمپین‌های فروش و آثار گرافیکی با ترکیب‌بندی عمیق و مدرن.",
+      "en": "Campaign key visuals, event posters, and editorial compositions with bold typographic depth."
+    },
+    "badge": "Posters",
+    "icon": "award",
+    "filterCategory": "poster"
+  },
+  {
+    "id": "srv-uiux",
+    "title": {
+      "fa": "طراحی UI / UX",
+      "en": "UI / UX Design"
+    },
+    "desc": {
+      "fa": "طراحی رابط کاربری وب‌سایت، اپلیکیشن، داشبورد و پروتوتایپ تعاملی با تمرکز بر تجربه کاربر.",
+      "en": "Modern web apps, dashboards, dark-mode interfaces, and interactive prototypes crafted for clarity."
+    },
+    "badge": "Interface",
+    "icon": "layout",
+    "filterCategory": "uiux"
+  }
+]

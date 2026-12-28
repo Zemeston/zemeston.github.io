@@ -1,0 +1,22 @@
+[
+  {
+    "id": "work-1798406908165",
+    "category": "logo",
+    "title": {
+      "fa": "لوگو با تم زمستونی",
+      "en": "Winter Theme Logo"
+    },
+    "subtitle": {
+      "fa": "لوگوی زمستونی با اسم Zelix",
+      "en": "Winter-style logo for Zelix"
+    },
+    "description": {
+      "fa": "لوگو با محتویات 3 بعدی برای اسم Zelix که کمتر از 3 ساعت به دست مشتری رسید",
+      "en": "A logo with 3D Assets with \"Zelix\" name. The customer got the final result within 3 Hours"
+    },
+    "client": "Zelix",
+    "year": "2025",
+    "tags": ["Photoshop", "Blender", "Illustrator"],
+    "imageUrl": "./uploads/work-zelix-logo.png"
+  }
+]

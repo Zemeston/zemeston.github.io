@@ -1,0 +1,27 @@
+{
+  "brandName": "Zemestoon",
+  "heroTag": {
+    "fa": "طراح گرافیک و کارگردان بصری • آماده پذیرش پروژه",
+    "en": "Graphic Designer & Visual Architect • Open for Commissions"
+  },
+  "heroTitle": {
+    "fa": "طراحی هویت‌های بصری سرد، دقیق و متمایز برای برندها",
+    "en": "Crafting Cold, Crisp & Unforgettable Visual Identities"
+  },
+  "heroSubtitle": {
+    "fa": "من Zemestoon هستم؛ طراح لوگو، بنرهای تبلیغاتی و استریم، پوسترهای مدرن و رابط کاربری (UI/UX). در اینجا می‌توانید نمونه‌کارها را ببینید و حتی پروژه‌های لایه‌باز .PSD را زنده در مرورگر ویرایش کنید.",
+    "en": "I am Zemestoon — crafting custom logos, banners, advertising posters, and modern UI/UX systems. Explore my works and edit real multi-layer .PSD files directly in your browser."
+  },
+  "aboutTitle": {
+    "fa": "استودیو خلاقیت Zemestoon",
+    "en": "Zemestoon Creative Lab"
+  },
+  "aboutBody": {
+    "fa": "ترکیب تایپوگرافی دقیق، نورپردازی عمیق و جزئیات تعاملی برای برندهایی که می‌خواهند در تاریکی بدرخشند.",
+    "en": "Blending sharp typography, atmospheric lighting, and interactive UI systems for brands built to stand out in the dark."
+  },
+  "telegram": "@zemestonam",
+  "discord": "@zemestoun",
+  "snowIntensity": 40,
+  "snowSpeed": 0.35
+}

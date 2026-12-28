@@ -1,0 +1,130 @@
+[
+  {
+    "id": "psd-cryo-hex-identity",
+    "title": {
+      "fa": "هویت بصری و لوگوی Cryo Hex",
+      "en": "Cryo Hex Brand Identity Deck"
+    },
+    "category": "logo",
+    "description": {
+      "fa": "فایل لایه‌باز معرفی برند Cryo Hex شامل لوگوی شش‌ضلعی، گرید معماری، پالت رنگ و لایه‌های متن قابل ویرایش.",
+      "en": "Open-layer brand identity deck for Cryo Hex featuring a hexagonal crystal emblem, swatch strip, dot matrix, and editable text layers."
+    },
+    "psdUrl": "./psds/cryo-hex-identity.psd",
+    "thumbnailUrl": "./uploads/cryo-hex-identity-thumb.png",
+    "dimensions": "1200 × 840 px",
+    "layerCount": 8
+  },
+  {
+    "id": "psd-vortex-esports-emblem",
+    "title": {
+      "fa": "لوگو و نشان تیمی Vortex Esports",
+      "en": "Vortex Esports Emblem & Crest"
+    },
+    "category": "logo",
+    "description": {
+      "fa": "نشان تیمی لایه‌باز با سپر فلزی، باله‌های V گرافیکی، خطوط سرعت و تیتر قابل ویرایش مخصوص برندهای گیمینگ.",
+      "en": "Open-layer esports crest .PSD with beveled shield frame, cyan-violet V emblem, speed slashes, and editable typography."
+    },
+    "psdUrl": "./psds/vortex-esports-emblem.psd",
+    "thumbnailUrl": "./uploads/vortex-esports-emblem-thumb.png",
+    "dimensions": "1000 × 1000 px",
+    "layerCount": 7
+  },
+  {
+    "id": "psd-nova-channel-banner",
+    "title": {
+      "fa": "بنر کانال یوتیوب و توییچ Nova",
+      "en": "Nova Creator Channel Header"
+    },
+    "category": "banner",
+    "description": {
+      "fa": "بنر عریض لایه‌باز مناسب یوتیوب و توییچ با کادر شیشه‌ای امن، افکت نور دوطرفه، نشان استریم و متن‌های قابل ویرایش.",
+      "en": "Widescreen creator header .PSD with HUD safe-area frame, dual atmospheric flares, live status pill, and editable channel typography."
+    },
+    "psdUrl": "./psds/nova-channel-banner.psd",
+    "thumbnailUrl": "./uploads/nova-channel-banner-thumb.png",
+    "dimensions": "1600 × 620 px",
+    "layerCount": 10
+  },
+  {
+    "id": "psd-frostbite-discord-banner",
+    "title": {
+      "fa": "بنر سرور دیسکورد Frostbite",
+      "en": "Frostbite Community Discord Banner"
+    },
+    "category": "banner",
+    "description": {
+      "fa": "کاور لایه‌باز مخصوص سرورهای دیسکورد و ایونت‌های گیمینگ شامل کریستال‌های یخی، کارت دعوت آنلاین و متن قابل تغییر.",
+      "en": "Layered Discord community header with faceted ice crystals, online invite pill card, glass ribbons, and editable invite typography."
+    },
+    "psdUrl": "./psds/frostbite-discord-banner.psd",
+    "thumbnailUrl": "./uploads/frostbite-discord-banner-thumb.png",
+    "dimensions": "1440 × 580 px",
+    "layerCount": 8
+  },
+  {
+    "id": "psd-subzero-ad-poster",
+    "title": {
+      "fa": "پوستر تبلیغاتی هدفون Subzero",
+      "en": "Subzero Audio Product Ad Poster"
+    },
+    "category": "poster",
+    "description": {
+      "fa": "پوستر تبلیغاتی محصول با حلقه‌های سونار، تصویرسازی هدفون استودیویی، دکمه CTA و ۴ لایه متن قابل ویرایش.",
+      "en": "High-contrast product key-visual poster featuring acoustic sonar rings, stylized studio headphones graphic, CTA pill, and 4 editable text layers."
+    },
+    "psdUrl": "./psds/subzero-ad-poster.psd",
+    "thumbnailUrl": "./uploads/subzero-ad-poster-thumb.png",
+    "dimensions": "960 × 1240 px",
+    "layerCount": 10
+  },
+  {
+    "id": "psd-hyperion-festival-poster",
+    "title": {
+      "fa": "پوستر رویداد دیجیتال Hyperion",
+      "en": "Hyperion Digital Art Festival Poster"
+    },
+    "category": "poster",
+    "description": {
+      "fa": "پوستر ایونت مدرن با خطوط شبکه‌ای سوئیسی، موج‌های نوری متحرک، گوی کریستالی و کارت زمان‌بندی قابل ویرایش.",
+      "en": "Editorial summit poster .PSD with Swiss frame lines, kinetic light waves, faceted crystal sphere, and editable event strip."
+    },
+    "psdUrl": "./psds/hyperion-festival-poster.psd",
+    "thumbnailUrl": "./uploads/hyperion-festival-poster-thumb.png",
+    "dimensions": "960 × 1240 px",
+    "layerCount": 10
+  },
+  {
+    "id": "psd-aether-dashboard-ui",
+    "title": {
+      "fa": "رابط کاربری داشبورد Aether OS",
+      "en": "Aether Cloud Analytics Dashboard UI"
+    },
+    "category": "uiux",
+    "description": {
+      "fa": "موکاپ لایه‌باز رابط کاربری داشبورد تیره شامل پنل ناوبری، کارت‌های آمار KPI، نمودار درآمد تعاملی و اعداد قابل ویرایش.",
+      "en": "Open-layer dark SaaS dashboard UI .PSD with browser shell, active sidebar, KPI stat cards, glowing spline chart, and editable metrics."
+    },
+    "psdUrl": "./psds/aether-dashboard-ui.psd",
+    "thumbnailUrl": "./uploads/aether-dashboard-ui-thumb.png",
+    "dimensions": "1440 × 920 px",
+    "layerCount": 10
+  },
+  {
+    "id": "psd-pulse-mobile-ui",
+    "title": {
+      "fa": "رابط کاربری اپلیکیشن موبایل Pulse Pay",
+      "en": "Pulse Mobile Wallet App UI Concept"
+    },
+    "category": "uiux",
+    "description": {
+      "fa": "کانسپت لایه‌باز اپلیکیشن موبایل مالی با بدنه گوشی، کارت اعتباری شیشه‌ای، بج‌های شناور و اعداد موجودی قابل ویرایش.",
+      "en": "Open-layer mobile wallet app presentation .PSD featuring titanium phone bezel, cobalt gradient balance card, callout badges, and editable UI labels."
+    },
+    "psdUrl": "./psds/pulse-mobile-ui.psd",
+    "thumbnailUrl": "./uploads/pulse-mobile-ui-thumb.png",
+    "dimensions": "1120 × 960 px",
+    "layerCount": 10
+  }
+]
