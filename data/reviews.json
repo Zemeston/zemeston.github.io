@@ -1,5 +1,133 @@
 [
   {
+    "id": "rev-1798468009665",
+    "author": "Erfan",
+    "role": {
+      "fa": "Erfan",
+      "en": "Website"
+    },
+    "text": {
+      "fa": "😶",
+      "en": "😶"
+    },
+    "platform": "Direct",
+    "rating": "8.99/10",
+    "avatarUrl": "./uploads/avatar-download---2026-07-12t192557.652.jpg",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "rev-1798467748569",
+    "author": "Eldoria",
+    "role": {
+      "fa": "Eldoria",
+      "en": "Discord Server"
+    },
+    "text": {
+      "fa": "حاجی مگه میشه تو 3 ساعت یه همچین چیزی بسازی مرد 😂🔥",
+      "en": "Dude, how is it even possible to build something like this in 3 hours?! 😂🔥"
+    },
+    "platform": "Discord",
+    "rating": "10/10",
+    "avatarUrl": "./uploads/avatar-p90y.png",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "rev-1798467634307",
+    "author": "Zkiller680",
+    "role": {
+      "fa": "Zkiller680",
+      "en": "Client"
+    },
+    "text": {
+      "fa": "یه پیکسل آرت از قرعه کشیش بردم و واقعا بمب بود",
+      "en": "I won a Pixel Art in Giveaway and it was SO NICE"
+    },
+    "platform": "Discord",
+    "rating": "9/10",
+    "avatarUrl": "./uploads/avatar-download---2025-11-02t202307.015.jpg",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "rev-1798467410989",
+    "author": "Kasra",
+    "role": {
+      "fa": "کسری",
+      "en": "Rapper"
+    },
+    "text": {
+      "fa": "کاوری که برام زدی باعث شد ویدیوم خیلی ویو بگیره دستت طلا 😂",
+      "en": "The thumbnail you made for me really helped my video get tons of views thanks a million 😂"
+    },
+    "platform": "Telegram",
+    "rating": "9.5/10",
+    "avatarUrl": "./uploads/avatar-3erwfgdb.png",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "rev-1798467236692",
+    "author": "Rfn",
+    "role": {
+      "fa": "Rfn",
+      "en": "Client"
+    },
+    "text": {
+      "fa": "تو خلق کردن شاهکار استعداد خاصی داری پسر 🔥",
+      "en": "You’ve got a special talent in creating masterpieces man 🔥"
+    },
+    "platform": "Discord",
+    "rating": "10/10",
+    "avatarUrl": "./uploads/avatar-download---2026-12-26t185608.703.jpg",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "rev-1798467133221",
+    "author": "Moeid",
+    "role": {
+      "fa": "Moeid",
+      "en": "Client"
+    },
+    "text": {
+      "fa": "برای پیجم لوگو گرفتم و میتونم بگم ابسولوت شاهکار",
+      "en": "I got a logo for my Instagram page and i can only say it was Absolute Masterpiece"
+    },
+    "platform": "Direct",
+    "rating": "9/10",
+    "avatarUrl": "./uploads/avatar-yitufc.png",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "rev-1798466795521",
+    "author": "Alireza2020",
+    "role": {
+      "fa": "Alireza2020",
+      "en": "Customer"
+    },
+    "text": {
+      "fa": "برای سرورم لوگو گرفتم و جدی بین بقیه سرورا تک بود",
+      "en": "I got a logo for my server, and honestly, it really stood out from all the other servers"
+    },
+    "platform": "Telegram",
+    "rating": "10/10",
+    "avatarUrl": "./uploads/avatar-569564684135561195.jpg",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "rev-1798466609336",
+    "author": "Devin",
+    "role": {
+      "fa": "Devin",
+      "en": "Customer"
+    },
+    "text": {
+      "fa": "یه واترمارک اختصاصی سفارش دادم کارش واقعا عالی‌ بود؛ سریع، خلاقانه، کارآمد و باکیفیت. 🔥",
+      "en": "I ordered a personal watermark. really nice work. fast, creative, efficient and high quality 🔥"
+    },
+    "platform": "Discord",
+    "rating": "10/10",
+    "avatarUrl": "./uploads/avatar-screenshot-2026-12-28-171145.png",
+    "date": "2026-12-28"
+  },
+  {
     "id": "rev-1798407096199",
     "author": "Zelix",
     "role": {

@@ -16,7 +16,11 @@
     },
     "client": "Zelix",
     "year": "2025",
-    "tags": ["Photoshop", "Blender", "Illustrator"],
+    "tags": [
+      "Photoshop",
+      "Blender",
+      "Illustrator"
+    ],
     "imageUrl": "./uploads/work-zelix-logo.png"
   }
 ]
