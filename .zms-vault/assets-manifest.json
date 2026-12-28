@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T15:12:00.000Z",
+  "updatedAt": "2026-12-28T15:39:17.510Z",
   "assets": {
     "uploads/work-zelix-logo.png": {
       "id": "uploads/work-zelix-logo.png",
@@ -94,102 +94,6 @@
       "publicUrl": "./uploads/work-uiux-cryo.png",
       "remoteSynced": true,
       "addedAt": "2026-12-28T14:02:11.017Z"
-    },
-    "uploads/avatar-screenshot-2026-12-28-171145.png": {
-      "id": "uploads/avatar-screenshot-2026-12-28-171145.png",
-      "fileName": "avatar-screenshot-2026-12-28-171145.png",
-      "originalName": "Screenshot 2026-12-28 171145.png",
-      "folder": "uploads",
-      "repoPath": "uploads/avatar-screenshot-2026-12-28-171145.png",
-      "publicUrl": "./uploads/avatar-screenshot-2026-12-28-171145.png",
-      "byteSize": 574079,
-      "sha256": "a787495609bd17302d6d9b1d27d966d0b482851d6963fc99acdc9b8b56875eba",
-      "remoteSynced": true,
-      "addedAt": "2026-12-28T14:03:28.644Z"
-    },
-    "uploads/avatar-569564684135561195.jpg": {
-      "id": "uploads/avatar-569564684135561195.jpg",
-      "fileName": "avatar-569564684135561195.jpg",
-      "originalName": "569564684135561195.jpg",
-      "folder": "uploads",
-      "repoPath": "uploads/avatar-569564684135561195.jpg",
-      "publicUrl": "./uploads/avatar-569564684135561195.jpg",
-      "byteSize": 176499,
-      "sha256": "d116e278268a5e6f66f3f7f42de07be04dcebe19bcedcf14bb46b1083be365fd",
-      "remoteSynced": true,
-      "addedAt": "2026-12-28T14:06:33.928Z"
-    },
-    "uploads/avatar-yitufc.png": {
-      "id": "uploads/avatar-yitufc.png",
-      "fileName": "avatar-yitufc.png",
-      "originalName": "yitufc.png",
-      "folder": "uploads",
-      "repoPath": "uploads/avatar-yitufc.png",
-      "publicUrl": "./uploads/avatar-yitufc.png",
-      "byteSize": 1984157,
-      "sha256": "3338417b5eb7d4d098a2a502da954ba8f6ac2ced8c5ab5841bffc9bd12ed9fb0",
-      "remoteSynced": true,
-      "addedAt": "2026-12-28T14:12:11.284Z"
-    },
-    "uploads/avatar-download---2026-12-26t185608.703.jpg": {
-      "id": "uploads/avatar-download---2026-12-26t185608.703.jpg",
-      "fileName": "avatar-download---2026-12-26t185608.703.jpg",
-      "originalName": "download - 2026-12-26T185608.703.jpg",
-      "folder": "uploads",
-      "repoPath": "uploads/avatar-download---2026-12-26t185608.703.jpg",
-      "publicUrl": "./uploads/avatar-download---2026-12-26t185608.703.jpg",
-      "byteSize": 52352,
-      "sha256": "c86c33ec1775e4262ab438129eb20a59373f8e314efb5e32060b10e4dc3f3d94",
-      "remoteSynced": true,
-      "addedAt": "2026-12-28T14:13:55.074Z"
-    },
-    "uploads/avatar-3erwfgdb.png": {
-      "id": "uploads/avatar-3erwfgdb.png",
-      "fileName": "avatar-3erwfgdb.png",
-      "originalName": "3erwfgdb.png",
-      "folder": "uploads",
-      "repoPath": "uploads/avatar-3erwfgdb.png",
-      "publicUrl": "./uploads/avatar-3erwfgdb.png",
-      "byteSize": 1502489,
-      "sha256": "829e65cb0d4132e0657aaab7f772b968ddf4548a0140272b2d3460f45033aec5",
-      "remoteSynced": true,
-      "addedAt": "2026-12-28T14:16:48.651Z"
-    },
-    "uploads/avatar-download---2025-11-02t202307.015.jpg": {
-      "id": "uploads/avatar-download---2025-11-02t202307.015.jpg",
-      "fileName": "avatar-download---2025-11-02t202307.015.jpg",
-      "originalName": "download - 2025-11-02T202307.015.jpg",
-      "folder": "uploads",
-      "repoPath": "uploads/avatar-download---2025-11-02t202307.015.jpg",
-      "publicUrl": "./uploads/avatar-download---2025-11-02t202307.015.jpg",
-      "byteSize": 36189,
-      "sha256": "dce8308430969edf6fa894d9510b28cef6828f3cf9357042aaf6e8ad46301f89",
-      "remoteSynced": true,
-      "addedAt": "2026-12-28T14:20:30.258Z"
-    },
-    "uploads/avatar-p90y.png": {
-      "id": "uploads/avatar-p90y.png",
-      "fileName": "avatar-p90y.png",
-      "originalName": "p90y'.png",
-      "folder": "uploads",
-      "repoPath": "uploads/avatar-p90y.png",
-      "publicUrl": "./uploads/avatar-p90y.png",
-      "byteSize": 827061,
-      "sha256": "52bccd8172dad4473036fad17a947731b1bd1c39e412ceb89581791d938fb8be",
-      "remoteSynced": true,
-      "addedAt": "2026-12-28T14:22:27.758Z"
-    },
-    "uploads/avatar-download---2026-07-12t192557.652.jpg": {
-      "id": "uploads/avatar-download---2026-07-12t192557.652.jpg",
-      "fileName": "avatar-download---2026-07-12t192557.652.jpg",
-      "originalName": "download - 2026-07-12T192557.652.jpg",
-      "folder": "uploads",
-      "repoPath": "uploads/avatar-download---2026-07-12t192557.652.jpg",
-      "publicUrl": "./uploads/avatar-download---2026-07-12t192557.652.jpg",
-      "byteSize": 28200,
-      "sha256": "7913ca611ffc814472f545926b42708b0f3b0be682c9fe55a467e652c233fdeb",
-      "remoteSynced": true,
-      "addedAt": "2026-12-28T14:26:46.241Z"
     },
     "psds/cryo-hex-identity.psd": {
       "id": "psds/cryo-hex-identity.psd",
@@ -366,6 +270,102 @@
       "byteSize": 142542,
       "remoteSynced": true,
       "addedAt": "2026-12-28T14:52:46.044Z"
+    },
+    "uploads/avatar-screenshot-2026-12-28-171145.png": {
+      "id": "uploads/avatar-screenshot-2026-12-28-171145.png",
+      "fileName": "avatar-screenshot-2026-12-28-171145.png",
+      "originalName": "Screenshot 2026-12-28 171145.png",
+      "folder": "uploads",
+      "repoPath": "uploads/avatar-screenshot-2026-12-28-171145.png",
+      "publicUrl": "./uploads/avatar-screenshot-2026-12-28-171145.png",
+      "byteSize": 574079,
+      "sha256": "a787495609bd17302d6d9b1d27d966d0b482851d6963fc99acdc9b8b56875eba",
+      "remoteSynced": true,
+      "addedAt": "2026-12-28T14:03:28.644Z"
+    },
+    "uploads/avatar-569564684135561195.jpg": {
+      "id": "uploads/avatar-569564684135561195.jpg",
+      "fileName": "avatar-569564684135561195.jpg",
+      "originalName": "569564684135561195.jpg",
+      "folder": "uploads",
+      "repoPath": "uploads/avatar-569564684135561195.jpg",
+      "publicUrl": "./uploads/avatar-569564684135561195.jpg",
+      "byteSize": 176499,
+      "sha256": "d116e278268a5e6f66f3f7f42de07be04dcebe19bcedcf14bb46b1083be365fd",
+      "remoteSynced": true,
+      "addedAt": "2026-12-28T14:06:33.928Z"
+    },
+    "uploads/avatar-yitufc.png": {
+      "id": "uploads/avatar-yitufc.png",
+      "fileName": "avatar-yitufc.png",
+      "originalName": "yitufc.png",
+      "folder": "uploads",
+      "repoPath": "uploads/avatar-yitufc.png",
+      "publicUrl": "./uploads/avatar-yitufc.png",
+      "byteSize": 1984157,
+      "sha256": "3338417b5eb7d4d098a2a502da954ba8f6ac2ced8c5ab5841bffc9bd12ed9fb0",
+      "remoteSynced": true,
+      "addedAt": "2026-12-28T14:12:11.284Z"
+    },
+    "uploads/avatar-download---2026-12-26t185608.703.jpg": {
+      "id": "uploads/avatar-download---2026-12-26t185608.703.jpg",
+      "fileName": "avatar-download---2026-12-26t185608.703.jpg",
+      "originalName": "download - 2026-12-26T185608.703.jpg",
+      "folder": "uploads",
+      "repoPath": "uploads/avatar-download---2026-12-26t185608.703.jpg",
+      "publicUrl": "./uploads/avatar-download---2026-12-26t185608.703.jpg",
+      "byteSize": 52352,
+      "sha256": "c86c33ec1775e4262ab438129eb20a59373f8e314efb5e32060b10e4dc3f3d94",
+      "remoteSynced": true,
+      "addedAt": "2026-12-28T14:13:55.074Z"
+    },
+    "uploads/avatar-3erwfgdb.png": {
+      "id": "uploads/avatar-3erwfgdb.png",
+      "fileName": "avatar-3erwfgdb.png",
+      "originalName": "3erwfgdb.png",
+      "folder": "uploads",
+      "repoPath": "uploads/avatar-3erwfgdb.png",
+      "publicUrl": "./uploads/avatar-3erwfgdb.png",
+      "byteSize": 1502489,
+      "sha256": "829e65cb0d4132e0657aaab7f772b968ddf4548a0140272b2d3460f45033aec5",
+      "remoteSynced": true,
+      "addedAt": "2026-12-28T14:16:48.651Z"
+    },
+    "uploads/avatar-download---2025-11-02t202307.015.jpg": {
+      "id": "uploads/avatar-download---2025-11-02t202307.015.jpg",
+      "fileName": "avatar-download---2025-11-02t202307.015.jpg",
+      "originalName": "download - 2025-11-02T202307.015.jpg",
+      "folder": "uploads",
+      "repoPath": "uploads/avatar-download---2025-11-02t202307.015.jpg",
+      "publicUrl": "./uploads/avatar-download---2025-11-02t202307.015.jpg",
+      "byteSize": 36189,
+      "sha256": "dce8308430969edf6fa894d9510b28cef6828f3cf9357042aaf6e8ad46301f89",
+      "remoteSynced": true,
+      "addedAt": "2026-12-28T14:20:30.258Z"
+    },
+    "uploads/avatar-p90y.png": {
+      "id": "uploads/avatar-p90y.png",
+      "fileName": "avatar-p90y.png",
+      "originalName": "p90y'.png",
+      "folder": "uploads",
+      "repoPath": "uploads/avatar-p90y.png",
+      "publicUrl": "./uploads/avatar-p90y.png",
+      "byteSize": 827061,
+      "sha256": "52bccd8172dad4473036fad17a947731b1bd1c39e412ceb89581791d938fb8be",
+      "remoteSynced": true,
+      "addedAt": "2026-12-28T14:22:27.758Z"
+    },
+    "uploads/avatar-download---2026-07-12t192557.652.jpg": {
+      "id": "uploads/avatar-download---2026-07-12t192557.652.jpg",
+      "fileName": "avatar-download---2026-07-12t192557.652.jpg",
+      "originalName": "download - 2026-07-12T192557.652.jpg",
+      "folder": "uploads",
+      "repoPath": "uploads/avatar-download---2026-07-12t192557.652.jpg",
+      "publicUrl": "./uploads/avatar-download---2026-07-12t192557.652.jpg",
+      "byteSize": 28200,
+      "sha256": "7913ca611ffc814472f545926b42708b0f3b0be682c9fe55a467e652c233fdeb",
+      "remoteSynced": true,
+      "addedAt": "2026-12-28T14:26:46.241Z"
     }
   }
 }
